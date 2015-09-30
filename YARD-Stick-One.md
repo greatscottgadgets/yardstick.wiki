@@ -15,6 +15,10 @@ YARD Stick One is a sub-1 GHz wireless transceiver IC on a USB dongle.  Based on
 
 The official operating frequencies are those supported by Texas Instruments.  Our testing has found the unofficial range to be reliable.
 
+## Firmware
+
+YARD Stick One is supported by [rfcat](https://bitbucket.org/atlas0fd00m/rfcat) and ships with rfcat firmware and [CC-Bootloader](https://github.com/AdamLaurie/CC-Bootloader).  The firmware and hardware are open source, and you can write your own firmware if you wish.
+
 ## Enclosure Options
 
 YARD Stick One ships without an enclosure.  It is designed to fit 3A-260906U from New Age Enclosures, but you will need to drill a hole for the SMA connector.  Another good option to protect YARD Stick One is 5/8" clear heat shrink tubing.
