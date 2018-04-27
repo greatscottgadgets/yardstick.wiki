@@ -1,13 +1,16 @@
-## Why doesn't the LED turn on when I plug in my YARD Stick One?
+* [What is the latest release?](#release)
+* [Why doesn't the LED turn on when I plug in my YARD Stick One?](#leds)
+* [My firmware isn't running, how do I enter bootloader mode?](#bootloader)
+***
 
-### Q:
-When I plug my YARD Stick One into a host computer, none of the indicator LEDs light up.  When transmitting or receiving, I sometimes see a LED illuminate.  Is this normal?
+### <a name="release">Q:</a> What is the latest release?
 
-### A:
-Yes.  This is the expected behavior of RfCat firmware.  The LED only illuminates while data is being transferred in transmit or receive mode.
+**A.** The latest rfcat release is 170508. It is available for download [here](https://bitbucket.org/atlas0fd00m/rfcat/downloads/).
 
-### Q:
-My firmware isn't running, how do I enter bootloader mode?
+### <a name="leds">Q:</a> Why doesn't the LED turn on when I plug in my YARD Stick One?
 
-### A:
-Bootloader mode can be triggered by connecting pins 7 and 9 on the P1 expansion header.
+**A.** Yes.  This is the expected behavior of RfCat firmware.  The LED only illuminates while data is being transferred in transmit or receive mode.
+
+### <a name="bootloader">Q:</a> My firmware isn't running, how do I enter bootloader mode?
+
+**A.** Bootloader mode can be triggered by connecting pins 7 and 9 on the P1 expansion header.
