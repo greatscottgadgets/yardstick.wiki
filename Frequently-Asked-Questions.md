@@ -14,5 +14,3 @@
 ### <a name="bootloader">Q:</a> My firmware isn't running, how do I enter bootloader mode?
 
 **A.** Bootloader mode can be triggered by connecting pins 7 and 9 on the P1 expansion header.
-
-### <a name="frequencies">Q:</a> What restricts the transmit frequencies?  Can it be modified for ham radio frequencies?
