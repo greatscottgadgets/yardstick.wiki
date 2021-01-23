@@ -5,7 +5,7 @@
 
 ### <a name="release">Q:</a> What is the latest release?
 
-**A.** The latest rfcat release is 170508. It is available for download [here](https://bitbucket.org/atlas0fd00m/rfcat/downloads/).
+**A.** The latest rfcat release may be found [here](https://github.com/atlas0fd00m/rfcat/releases).
 
 ### <a name="leds">Q:</a> Why doesn't the LED turn on when I plug in my YARD Stick One?
 
