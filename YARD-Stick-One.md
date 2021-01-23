@@ -17,7 +17,7 @@ The official operating frequencies are those supported by Texas Instruments.  Ou
 
 ## Firmware
 
-YARD Stick One is supported by [rfcat](https://bitbucket.org/atlas0fd00m/rfcat) and ships with rfcat firmware and [CC-Bootloader](https://github.com/AdamLaurie/CC-Bootloader).  The firmware and hardware are open source, and you can write your own firmware if you wish.
+YARD Stick One is supported by [rfcat](https://github.com/atlas0fd00m/rfcat) and ships with rfcat firmware and [CC-Bootloader](https://github.com/AdamLaurie/CC-Bootloader).  The firmware and hardware are open source, and you can write your own firmware if you wish.
 
 ## Enclosure Options
 
